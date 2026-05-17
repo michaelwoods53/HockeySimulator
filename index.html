@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hockey Shot Lab</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="rink-panel">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Interactive hockey shooting game"></canvas>
+        <div class="touch-pad" aria-hidden="true">
+          <button class="touch-btn" data-dir="up">Up</button>
+          <div class="touch-row">
+            <button class="touch-btn" data-dir="left">Left</button>
+            <button class="touch-btn shoot-touch">Shoot</button>
+            <button class="touch-btn" data-dir="right">Right</button>
+          </div>
+          <button class="touch-btn" data-dir="down">Down</button>
+        </div>
+      </section>
+
+      <aside class="hud" aria-label="Game status and upgrades">
+        <div class="scoreboard">
+          <div>
+            <span class="metric-label">Goals</span>
+            <strong id="goals">0</strong>
+          </div>
+          <div>
+            <span class="metric-label">Points</span>
+            <strong id="points">0</strong>
+          </div>
+          <div>
+            <span class="metric-label">Streak</span>
+            <strong id="streak">0</strong>
+          </div>
+        </div>
+
+        <div class="control-row">
+          <button id="debugButton" class="debug-button" type="button">Debug: free upgrades</button>
+          <button id="resetButton" class="reset-button" type="button">Reset</button>
+        </div>
+
+        <div id="upgrades" class="upgrade-list"></div>
+      </aside>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
